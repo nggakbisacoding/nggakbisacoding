@@ -70,11 +70,11 @@
 
 ## 🏷 Novel Updated
 <!-- BLOG-POST-LIST:START -->
+- [Roshidere Jilid 12 Chapter 4 Bahasa Indonesia](https://zerokaito.blogspot.com/2026/12/roshidere-jilid-12-chapter-4-bahasa.html)
 - [Roshidere Jilid 12 Chapter 3 Bahasa Indonesia](https://zerokaito.blogspot.com/2026/11/roshidere-jilid-12-chapter-3-bahasa.html)
 - [Roshidere Jilid 12 Chapter 2 Bahasa Indonesia](https://zerokaito.blogspot.com/2026/11/roshidere-jilid-12-chapter-2-bahasa.html)
 - [Gimai Seikatsu Volume 18 Chapter 1](https://zerokaito.blogspot.com/2026/11/gimai-seikatsu-volume-18-chapter-1.html)
 - [Tenshi-sama Volume 13 Ilustrasi](https://zerokaito.blogspot.com/2026/11/tenshi-sama-volume-13-ilustrasi.html)
-- [Roshidere Jilid 12 Chapter 1 Bahasa Indonesia](https://zerokaito.blogspot.com/2026/11/roshidere-jilid-12-chapter-1-bahasa.html)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📃 Things (to / wanna) do: 
